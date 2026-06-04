@@ -1,0 +1,10 @@
+﻿PHP 7.4+
+Apache atau Nginx
+MySQL / MariaDB
+Ekstensi PHP: mysqli, mbstring, json, curl, gd, zip, fileinfo
+Composer (opsional, jika memakai dependensi dari repo induk)
+
+Catatan:
+- Repo ini adalah subset dari aplikasi PMB ITATS.
+- Konfigurasi database dan `base_url` tetap mengikuti environment repo utama.
+- Jika ingin fitur lain berjalan, ambil dependensi tambahan dari repo PMB induk.

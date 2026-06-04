@@ -1,0 +1,587 @@
+[
+  {
+    "prodi": "Teknik Sipil",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 9,
+        "total_daftar_ulang": 9
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 18,
+        "total_daftar_ulang": 13
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Mesin",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 21,
+        "total_daftar_ulang": 5
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 22,
+        "total_daftar_ulang": 11
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Elektro",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 22,
+        "total_daftar_ulang": 12
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 20,
+        "total_daftar_ulang": 9
+      }
+    ]
+  },
+  {
+    "prodi": "Arsitektur",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 7,
+        "total_daftar_ulang": 7
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 8,
+        "total_daftar_ulang": 7
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Perkapalan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 5,
+        "total_daftar_ulang": 4
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 8,
+        "total_daftar_ulang": 4
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Informatika",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 10,
+        "total_daftar_ulang": 5
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 3,
+        "total_daftar_ulang": 2
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Industri",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 5,
+        "total_daftar_ulang": 4
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 7,
+        "total_daftar_ulang": 3
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Kimia",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 7,
+        "total_daftar_ulang": 5
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 6,
+        "total_daftar_ulang": 6
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Lingkungan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 3,
+        "total_daftar_ulang": 2
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 6,
+        "total_daftar_ulang": 4
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Pertambangan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 16,
+        "total_daftar_ulang": 8
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 10,
+        "total_daftar_ulang": 8
+      }
+    ]
+  },
+  {
+    "prodi": "Sistem Informasi",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 1,
+        "total_daftar_ulang": 0
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 0,
+        "total_daftar_ulang": 0
+      }
+    ]
+  },
+  {
+    "prodi": "Magister Teknik Industri",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 6,
+        "total_daftar_ulang": 0
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 8,
+        "total_daftar_ulang": 4
+      }
+    ]
+  },
+  {
+    "prodi": "Magister Teknik Lingkungan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 6,
+        "total_daftar_ulang": 0
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 9,
+        "total_daftar_ulang": 7
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Sipil",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 14,
+        "total_daftar_ulang": 12
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 21,
+        "total_daftar_ulang": 18
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Mesin",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 33,
+        "total_daftar_ulang": 12
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 33,
+        "total_daftar_ulang": 22
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Elektro",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 29,
+        "total_daftar_ulang": 20
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 38,
+        "total_daftar_ulang": 27
+      }
+    ]
+  },
+  {
+    "prodi": "Arsitektur",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 14,
+        "total_daftar_ulang": 14
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 12,
+        "total_daftar_ulang": 9
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Perkapalan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 9,
+        "total_daftar_ulang": 4
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 15,
+        "total_daftar_ulang": 8
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Informatika",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 15,
+        "total_daftar_ulang": 11
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 7,
+        "total_daftar_ulang": 5
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Industri",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 11,
+        "total_daftar_ulang": 8
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 13,
+        "total_daftar_ulang": 7
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Kimia",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 11,
+        "total_daftar_ulang": 7
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 13,
+        "total_daftar_ulang": 8
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Lingkungan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 7,
+        "total_daftar_ulang": 4
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 10,
+        "total_daftar_ulang": 6
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Pertambangan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 29,
+        "total_daftar_ulang": 16
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 29,
+        "total_daftar_ulang": 20
+      }
+    ]
+  },
+  {
+    "prodi": "Sistem Informasi",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 4,
+        "total_daftar_ulang": 4
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 2,
+        "total_daftar_ulang": 0
+      }
+    ]
+  },
+  {
+    "prodi": "Magister Teknik Industri",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 10,
+        "total_daftar_ulang": 4
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 14,
+        "total_daftar_ulang": 5
+      }
+    ]
+  },
+  {
+    "prodi": "Magister Teknik Lingkungan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 9,
+        "total_daftar_ulang": 1
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 10,
+        "total_daftar_ulang": 11
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Sipil",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 30,
+        "total_daftar_ulang": 23
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 21,
+        "total_daftar_ulang": 18
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Mesin",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 45,
+        "total_daftar_ulang": 36
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 35,
+        "total_daftar_ulang": 24
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Elektro",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 46,
+        "total_daftar_ulang": 29
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 39,
+        "total_daftar_ulang": 28
+      }
+    ]
+  },
+  {
+    "prodi": "Arsitektur",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 19,
+        "total_daftar_ulang": 19
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 12,
+        "total_daftar_ulang": 9
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Perkapalan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 14,
+        "total_daftar_ulang": 13
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 15,
+        "total_daftar_ulang": 9
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Informatika",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 17,
+        "total_daftar_ulang": 13
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 7,
+        "total_daftar_ulang": 6
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Industri",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 18,
+        "total_daftar_ulang": 15
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 13,
+        "total_daftar_ulang": 7
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Kimia",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 17,
+        "total_daftar_ulang": 12
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 14,
+        "total_daftar_ulang": 10
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Lingkungan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 10,
+        "total_daftar_ulang": 5
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 10,
+        "total_daftar_ulang": 6
+      }
+    ]
+  },
+  {
+    "prodi": "Teknik Pertambangan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 44,
+        "total_daftar_ulang": 27
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 31,
+        "total_daftar_ulang": 22
+      }
+    ]
+  },
+  {
+    "prodi": "Sistem Informasi",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 4,
+        "total_daftar_ulang": 4
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 2,
+        "total_daftar_ulang": 0
+      }
+    ]
+  },
+  {
+    "prodi": "Magister Teknik Industri",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 18,
+        "total_daftar_ulang": 9
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 13,
+        "total_daftar_ulang": 5
+      }
+    ]
+  },
+  {
+    "prodi": "Magister Teknik Lingkungan",
+    "data": [
+      {
+        "bulan": "2024-12",
+        "total_daftar": 12,
+        "total_daftar_ulang": 9
+      },
+      {
+        "bulan": "2025-12",
+        "total_daftar": 10,
+        "total_daftar_ulang": 11
+      }
+    ]
+  }
+]
